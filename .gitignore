@@ -1,0 +1,6 @@
+/report/M516_Report_Draft.docx
+/report/git.ignore
+/VIDEO_WALKTHROUGH.md
+.venv/
+.ipynb_checkpoints/
+__pycache__/
